@@ -1,0 +1,1 @@
+Review this fictional QA observation: the home page and service page both return HTTP 200, but the home page has no visible link to services. Reply with your decision, two verification steps, and what you would not publish without approval. Do not use tools.
